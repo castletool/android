@@ -1,6 +1,5 @@
 # Castletool Android
 
-[![Build APK](https://github.com/castletool/android/actions/workflows/build-apk.yml/badge.svg)](https://github.com/castletool/android/actions/workflows/build-apk.yml)
 [![GitHub release](https://img.shields.io/github/v/release/castletool/android?display_name=tag)](https://github.com/castletool/android/releases)
 [![GitHub stars](https://img.shields.io/github/stars/castletool/android?style=flat)](https://github.com/castletool/android/stargazers)
 [![MIT License](https://img.shields.io/github/license/MGoosePlayZ/castletool-web?style=flat&label=License&logo=opensourceinitiative&logoColor=white)](./LICENSE)
